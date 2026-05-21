@@ -1,0 +1,16 @@
+# generated / input media — not source code
+*.pptx
+*.mp4
+*.pdf
+*.mp3
+*.png
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
